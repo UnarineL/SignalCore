@@ -1,0 +1,8 @@
+{
+  "failed_login_threshold": 3,
+  "time_window_seconds": 60,
+  "severities": {
+    "failed_login_burst": "HIGH",
+    "service_account_burst": "MEDIUM"
+  }
+}
